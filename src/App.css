@@ -1,0 +1,19 @@
+.app-container {
+  display: flex;
+  height: 100vh; /* Ensures full height */
+  width: 100vw;
+}
+
+.sidebar {
+  width: 16rem; /* Fixed width */
+  /* height: 100vh; */
+  background-color: #2d3748;
+  color: white;
+}
+
+.content {
+  flex: 1; /* Takes remaining space */
+  /* padding: 1rem; */
+  background-color: #f2f0ef;
+  overflow-y: auto; /* Enables scrolling if content is large */
+}

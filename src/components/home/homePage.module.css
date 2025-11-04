@@ -1,0 +1,412 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track, #f1f5f9);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb, #1d4ed8);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover, #1e40af);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  --scrollbar-track: #374151;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  --scrollbar-thumb: #60a5fa;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  --scrollbar-thumb-hover: #3b82f6;
+}
+
+.container {
+  padding: 80px 20px 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1a1a1a;
+}
+
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-image: url('assets/legal-ai.jpeg');
+  background-size: cover;
+  background-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(101, 75, 233, 0.6), rgba(61, 106, 197, 0.55));
+  z-index: 1;
+}
+
+.heroTitle {
+  position: relative;
+  z-index: 2;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  letter-spacing: -0.03em;
+}
+
+.heroText {
+  position: relative;
+  z-index: 2;
+  font-size: 1.2rem;
+  color: #e0e7ff;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.ctaButton {
+  position: relative;
+  z-index: 2;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.ctaButton:hover {
+  background: linear-gradient(90deg, #1e40af, #2563eb);
+}
+
+.divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #d1d5db, transparent);
+  margin: 50px 0;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.featureCard {
+  display: flex;
+  align-items: center;
+  min-height: 200px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.featureCardHover {
+  transform: translateY(-5px);
+}
+
+.featureCardHover .featureImage img {
+  transform: scale(1.03);
+}
+
+.featureCardHover appreciations {
+  color: #1d4ed8;
+}
+
+.featureCardVisible .featureContent p {
+  color: #374151;
+}
+
+.featureCardLeft {
+  flex-direction: row;
+}
+
+.featureCardRight {
+  flex-direction: row-reverse;
+}
+
+.featureImage {
+  flex: 1;
+  max-width: 50%;
+  height: 100%;
+}
+
+.featureImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.featureContent {
+  flex: 1;
+  padding: 2rem;
+}
+
+.featureContent h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.featureTitle {
+  position: relative;
+  color: black;
+}
+
+.featureTitle::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+  transition: width 0.2s ease;
+}
+
+.featureContent p {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.testimonials {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2rem;
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.testimonialCard {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 2px 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.testimonialQuote {
+  color: #374151;
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.testimonialAuthor {
+  margin-top: 0.8rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.themeToggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px;
+  background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+  color: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.themeToggle:hover {
+  background: linear-gradient(90deg, #1e40af, #2563eb);
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+}
+
+[data-theme="dark"] {
+  background: linear-gradient(180deg, #1f2937 0%, #111827 100%);
+  color: #e5e7eb;
+}
+
+[data-theme="dark"] .container {
+  color: #e5e7eb;
+}
+
+[data-theme="dark"] .hero {
+  background-image: url('/assets/legal-ai-dark.jpeg');
+}
+
+[data-theme="dark"] .heroOverlay {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.6), rgba(147, 197, 253, 0.55));
+}
+
+[data-theme="dark"] .featureCard {
+  background: rgba(31, 41, 55, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="dark"] .featureContent h3 {
+  color: #bfdbfe;
+}
+
+[data-theme="dark"] .featureCardVisible .featureContent h3 {
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .featureContent p {
+  color: #d1d5db;
+}
+
+[data-theme="dark"] .featureCardVisible .featureContent p {
+  color: #e5e7eb;
+}
+
+[data-theme="dark"] .testimonials h2 {
+  color: #bfdbfe;
+}
+
+[data-theme="dark"] .testimonialCard {
+  background: rgba(55, 65, 81, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="dark"] .testimonialQuote {
+  color: #d1d5db;
+}
+
+[data-theme="dark"] .testimonialAuthor {
+  color: #f3f4f6;
+}
+
+[data-theme="dark"] .divider {
+  background: linear-gradient(to right, transparent, #2064c4, transparent);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 60px 15px;
+    max-width: 90%;
+  }
+
+  .hero {
+    padding: 70px 15px;
+  }
+
+  .heroTitle {
+    font-size: 2.3rem;
+  }
+
+  .heroText {
+    font-size: 1.1rem;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .featureCard {
+    flex-direction: column !important;
+  }
+
+  .featureImage {
+    max-width: 100%;
+    height: 180px;
+  }
+
+  .featureContent {
+    padding: 1.5rem;
+  }
+
+  .featureContent h3 {
+    font-size: 1.4rem;
+  }
+
+  .featureContent p {
+    font-size: 0.95rem;
+  }
+
+  .testimonialGrid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .heroTitle {
+    font-size: 1.8rem;
+  }
+
+  .heroText {
+    font-size: 0.95rem;
+  }
+
+  .ctaButton {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+  }
+
+  .featureImage {
+    height: 140px;
+  }
+
+  .featureContent h3 {
+    font-size: 1.2rem;
+  }
+
+  .featureContent p {
+    font-size: 0.9rem;
+  }
+}
