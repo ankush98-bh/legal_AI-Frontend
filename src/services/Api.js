@@ -1,6 +1,6 @@
 import axios from 'axios';
-const ApiURL = 'http://127.0.0.1:8000/api/'
-
+const ApiURL = "http://74.225.226.138:8000/api/" 
+          // 'http://127.0.0.1:8000/api/' for localhost testing
 // Legal Drafting 
 export const draftDocumentList =()=>{  
     const response =  axios.get(`${ApiURL}upload-drafts/list_drafts/`,
